@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>🎮 Piedra, Papel o Tijera 🎮</h1>
+  
+  <p>Elige tu jugada:</p>
+  
+  <!-- Botones para elegir jugada -->
+  <div class="botones">
+    <button onclick="jugar('piedra')"><img src="images/rock.png" alt="" id="btn-piedra"></button>
+    <button onclick="jugar('papel')"><img src="images/paper.png" alt="" id="btn-papel"></button>
+    <button onclick="jugar('tijera')"><img src="images/scissor.png" alt="" id="btn-tijera"></button>
+  </div>
+  
+  <!-- Aquí se muestran las jugadas -->
+  <div class="jugadas" id="jugadas"></div>
+  
+  <!-- Aquí se muestra el resultado -->
+  <div class="resultado" id="resultado"></div>
+  
+  <!-- Aquí se muestra el marcador -->
+  <div class="marcador" id="marcador">
+    Tú: 0 | Computadora: 0
+  </div>
+  <script src="simulador.js"></script>
+</body>
+</html>
